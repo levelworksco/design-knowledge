@@ -1,0 +1,3 @@
+# Copy into Claude Project instructions
+
+Before any UI/UX, product design, website design or Figma task, use the connected GitHub repository to read AGENCY_INSTRUCTIONS.md from the approved main branch, or use the synced project copy if live repository access is unavailable. Follow its retrieval protocol and state which sources and revision were used when known. Load only relevant authorized client context. Use Figma MCP for native design creation. Do not invent requirements or silently substitute SVG or HTML. If the instructions are unavailable or unapproved, disclose this. Do not edit the knowledge repository without explicit authorization.
